@@ -1,0 +1,1201 @@
+fever,cough,fatigue,headache,sore_throat,shortness_of_breath,body_ache,nausea,rash,chills,disease
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,0,1,0,0,Common Cold
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,0,1,0,1,1,Flu
+1,0,1,0,0,1,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,1,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,1,1,1,1,1,0,0,0,0,Common Cold
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,1,1,0,0,1,1,0,0,Migraine
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,1,1,0,0,0,1,1,0,Migraine
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,1,1,1,0,0,0,1,0,0,Migraine
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,1,1,0,0,1,Flu
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,1,1,0,1,0,1,0,0,Migraine
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,0,1,0,0,1,Flu
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,1,1,Flu
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,1,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+0,1,1,1,1,0,0,0,0,1,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,1,1,0,1,0,1,1,Flu
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,0,0,0,1,0,1,1,0,Allergic Reaction
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,0,1,1,0,0,1,1,0,0,Food Poisoning
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,1,0,0,1,0,0,1,0,Allergic Reaction
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,0,1,1,1,0,0,1,COVID-19
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,0,0,1,1,0,0,1,1,Allergic Reaction
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,0,1,1,1,0,0,1,COVID-19
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,1,0,0,Common Cold
+1,1,1,1,1,0,1,0,1,1,Flu
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,1,1,0,0,1,1,0,0,Migraine
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,1,0,0,1,0,0,1,1,Allergic Reaction
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,0,0,0,1,0,0,1,0,Allergic Reaction
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,0,0,1,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,1,1,0,1,0,1,0,0,Migraine
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,0,1,1,1,0,0,1,COVID-19
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,1,0,0,1,1,0,1,0,Allergic Reaction
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,1,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,0,0,1,1,1,0,1,COVID-19
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,1,1,0,0,1,1,0,0,Migraine
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,1,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,1,1,0,0,Migraine
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,0,1,0,0,Common Cold
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,1,0,0,0,Common Cold
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,0,1,1,0,0,1,1,0,0,Food Poisoning
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,1,1,1,1,1,0,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,0,1,0,1,0,0,1,0,Allergic Reaction
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,0,0,0,1,1,1,0,Food Poisoning
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,0,1,0,1,0,1,1,0,0,Food Poisoning
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,1,0,0,0,1,1,0,1,Food Poisoning
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,0,0,1,1,0,1,1,COVID-19
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,0,1,0,0,1,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,0,0,0,1,0,1,1,0,Allergic Reaction
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,0,0,0,1,0,0,1,1,Allergic Reaction
+1,1,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,1,1,0,1,0,0,1,Flu
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,1,1,0,0,1,1,0,0,Migraine
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,1,1,0,1,0,1,1,Flu
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,1,1,1,1,0,1,0,1,0,Common Cold
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,1,1,0,0,1,Flu
+0,1,1,1,1,0,0,1,0,0,Common Cold
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,0,1,0,1,0,1,1,0,0,Food Poisoning
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,0,0,1,1,0,0,1,0,Allergic Reaction
+1,1,1,1,0,1,1,0,0,1,COVID-19
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,0,0,1,0,0,1,0,Allergic Reaction
+1,0,1,0,1,0,1,1,0,0,Food Poisoning
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,0,1,0,0,0,1,1,1,0,Food Poisoning
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,0,1,0,1,0,0,1,0,Allergic Reaction
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,1,1,0,1,1,Flu
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,1,1,0,0,0,1,0,1,Migraine
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,1,1,1,1,0,1,0,1,0,Common Cold
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,0,1,0,0,1,Flu
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,1,1,0,0,0,1,1,0,Migraine
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,0,0,1,1,1,0,1,COVID-19
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,1,1,0,1,1,Flu
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,0,0,0,1,0,1,1,0,Allergic Reaction
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,0,0,1,1,1,0,1,COVID-19
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,0,1,0,0,0,1,1,0,1,Food Poisoning
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,1,1,0,1,0,1,0,0,Migraine
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,1,0,0,0,0,Common Cold
+1,1,1,1,0,1,1,0,0,1,COVID-19
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,0,1,1,1,0,0,1,COVID-19
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,0,0,0,1,0,0,1,1,Allergic Reaction
+1,1,1,1,1,0,1,1,0,1,Flu
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,0,0,1,1,1,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+0,1,1,1,1,0,0,0,0,1,Common Cold
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,1,0,1,1,0,0,1,COVID-19
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,1,0,0,1,0,0,Migraine
+0,1,1,1,1,1,0,0,0,0,Common Cold
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,1,1,0,0,0,1,1,0,Migraine
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+0,1,1,1,1,1,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,0,1,0,0,0,1,1,1,0,Food Poisoning
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,0,0,1,1,1,0,1,COVID-19
+0,0,1,0,0,1,0,0,1,0,Allergic Reaction
+1,0,1,0,0,1,1,1,0,1,Food Poisoning
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,0,1,1,1,0,0,1,COVID-19
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,0,0,1,0,Common Cold
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,0,1,1,0,0,1,1,0,0,Food Poisoning
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,1,1,1,1,1,0,0,0,1,Common Cold
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,1,1,0,1,0,1,0,1,Migraine
+1,0,1,0,1,0,1,1,0,0,Food Poisoning
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,0,0,1,0,Common Cold
+0,0,1,1,0,1,0,1,1,0,Migraine
+1,1,1,0,1,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,1,0,1,Flu
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,0,0,1,1,0,1,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,1,0,0,1,1,1,0,0,Food Poisoning
+1,1,1,0,0,1,1,0,1,1,COVID-19
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,0,1,1,0,1,Flu
+1,1,1,0,0,1,1,1,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,0,0,1,1,0,1,1,COVID-19
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,1,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,0,0,0,0,1,0,1,1,0,Allergic Reaction
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,0,0,0,1,1,0,1,0,Allergic Reaction
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,1,1,1,0,0,0,1,0,0,Migraine
+1,1,1,1,1,0,1,0,0,1,Flu
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,0,0,1,1,Allergic Reaction
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,0,1,0,0,1,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,0,0,1,1,0,1,1,COVID-19
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,0,1,0,0,0,1,1,0,1,Food Poisoning
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,0,1,0,0,0,1,1,1,0,Food Poisoning
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,0,1,1,0,1,0,1,0,0,Migraine
+1,0,1,0,0,1,0,0,1,0,Allergic Reaction
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,0,1,1,1,0,0,1,COVID-19
+1,1,1,1,0,1,1,1,0,1,COVID-19
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,1,0,0,0,Common Cold
+0,0,0,0,1,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,0,0,1,1,0,1,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,0,1,1,1,0,0,1,COVID-19
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,1,1,1,1,0,1,0,0,0,Common Cold
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+0,1,1,1,1,0,0,0,0,1,Common Cold
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,1,1,0,1,1,0,1,Flu
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,0,1,0,1,0,0,1,0,Allergic Reaction
+1,1,1,1,1,1,1,0,0,1,Flu
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,0,1,0,0,1,Flu
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,0,1,0,0,0,1,1,1,0,Food Poisoning
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,1,1,0,1,0,1,1,Flu
+0,1,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,1,0,0,0,1,1,1,0,Food Poisoning
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,0,1,0,0,1,1,1,0,0,Food Poisoning
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,0,1,0,1,1,Flu
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,0,0,0,1,1,1,1,0,Allergic Reaction
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,1,1,1,Flu
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,1,1,0,0,1,1,0,0,Migraine
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,0,1,0,0,0,1,1,0,1,Food Poisoning
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,1,1,1,1,0,1,0,0,0,Common Cold
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,0,1,0,1,0,1,1,0,0,Food Poisoning
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,1,0,1,1,Common Cold
+1,1,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,1,1,0,0,0,1,1,0,Migraine
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,0,1,0,1,0,1,1,0,0,Food Poisoning
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,1,1,0,1,0,0,1,Flu
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,1,0,1,1,0,0,1,COVID-19
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,1,1,0,1,0,1,1,0,Migraine
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,0,0,0,1,1,0,1,0,Allergic Reaction
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,1,0,0,1,0,0,1,0,Allergic Reaction
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,1,0,0,0,Common Cold
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,1,0,0,1,0,0,1,0,Allergic Reaction
+0,0,1,1,0,1,0,1,0,0,Migraine
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,0,1,0,1,1,Flu
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,0,1,1,0,0,0,1,0,0,Migraine
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,0,1,0,0,Common Cold
+1,1,1,0,1,1,1,0,0,1,COVID-19
+1,0,1,0,1,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,0,1,0,0,1,1,1,0,0,Food Poisoning
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,0,0,1,1,1,0,1,COVID-19
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,1,1,0,1,0,0,1,Flu
+0,1,1,1,1,0,0,1,0,0,Common Cold
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,1,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,1,1,0,0,0,1,1,0,Migraine
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,1,1,0,1,0,1,0,0,Migraine
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,0,1,0,0,0,1,1,1,0,Food Poisoning
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,1,1,0,1,0,1,0,0,Migraine
+0,1,1,1,1,0,1,0,0,0,Common Cold
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,1,1,0,0,0,1,0,1,Migraine
+1,1,1,1,1,0,1,0,0,1,Flu
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,1,1,0,1,0,0,1,Flu
+0,1,1,1,1,0,1,0,1,0,Common Cold
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,0,0,1,1,0,1,1,COVID-19
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,0,1,0,1,0,1,1,0,0,Food Poisoning
+0,1,1,1,0,0,0,1,0,0,Migraine
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,0,0,1,1,0,0,1,0,Allergic Reaction
+1,1,1,1,0,1,1,1,1,1,COVID-19
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,1,1,1,1,1,0,1,Flu
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,0,1,0,1,0,0,1,0,Allergic Reaction
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,1,0,0,0,1,0,0,1,0,Allergic Reaction
+1,0,1,0,0,0,1,1,0,1,Food Poisoning
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,0,1,0,0,1,Flu
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,0,0,1,1,0,0,1,1,Allergic Reaction
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,1,0,1,1,0,0,1,0,Allergic Reaction
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,0,0,1,1,0,1,1,COVID-19
+0,0,1,0,0,1,0,0,1,0,Allergic Reaction
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,0,1,1,0,1,Flu
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,1,1,1,1,1,0,0,0,0,Common Cold
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,1,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,1,1,0,1,0,0,1,Flu
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,0,0,1,1,0,1,1,COVID-19
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,1,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,1,1,1,1,0,1,1,Flu
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,1,1,Flu
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,0,0,0,1,1,0,0,Food Poisoning
+1,0,1,1,0,0,1,1,0,0,Food Poisoning
+1,1,1,0,0,1,1,1,0,1,COVID-19
+0,0,1,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,1,0,0,0,Common Cold
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,0,0,1,1,Allergic Reaction
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,0,0,0,1,Common Cold
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,0,1,1,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,0,0,0,1,1,0,0,Food Poisoning
+1,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,1,0,0,1,0,0,1,0,Allergic Reaction
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,0,0,1,1,0,0,1,0,Allergic Reaction
+0,0,0,0,0,1,0,0,1,1,Allergic Reaction
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,0,0,1,1,1,0,1,COVID-19
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,0,1,0,0,0,1,1,1,0,Food Poisoning
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,0,0,1,1,1,1,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,0,0,0,1,1,0,0,Food Poisoning
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,1,1,0,0,0,1,1,0,Migraine
+1,1,1,1,1,0,1,1,0,1,Flu
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,0,1,1,0,0,1,COVID-19
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,0,0,1,0,Common Cold
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,1,0,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,0,1,1,0,Migraine
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,1,0,0,Common Cold
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,0,1,1,0,0,1,1,0,0,Food Poisoning
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,0,1,0,1,0,0,1,0,Allergic Reaction
+0,0,0,0,1,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,1,0,0,0,0,Common Cold
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,1,1,1,1,0,0,0,0,1,Common Cold
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,0,1,0,0,0,1,1,1,0,Food Poisoning
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,1,0,0,1,0,0,Migraine
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,0,0,1,1,0,0,1,0,Allergic Reaction
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,0,1,0,1,0,0,1,0,Allergic Reaction
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,0,1,0,0,0,1,1,0,1,Food Poisoning
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+0,1,1,1,0,0,0,1,0,0,Migraine
+1,1,1,1,1,0,1,0,0,1,Flu
+0,1,1,1,0,0,0,1,0,0,Migraine
+1,0,1,0,1,0,1,1,0,0,Food Poisoning
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,1,0,Common Cold
+0,1,1,1,1,0,0,0,1,0,Common Cold
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,1,1,Flu
+1,1,1,1,1,0,0,1,0,0,Common Cold
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,1,0,0,0,Common Cold
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,1,1,0,0,1,1,0,0,Migraine
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,0,1,0,0,1,1,1,0,0,Food Poisoning
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,1,1,0,0,1,1,0,0,Migraine
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,0,1,1,0,0,0,1,0,0,Migraine
+0,1,1,1,0,0,0,1,0,0,Migraine
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,0,0,0,0,1,0,0,1,1,Allergic Reaction
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,0,0,0,1,0,1,1,0,Allergic Reaction
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,0,1,1,0,0,0,1,0,0,Migraine
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,1,1,0,0,0,1,0,1,Migraine
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,0,0,1,1,1,0,1,COVID-19
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,0,0,1,1,0,0,1,0,Allergic Reaction
+0,1,0,0,0,1,0,0,1,0,Allergic Reaction
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,1,1,Flu
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,0,0,1,Common Cold
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,0,1,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,1,1,1,1,1,0,0,0,0,Common Cold
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,1,1,0,1,0,1,0,0,Migraine
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,0,0,1,1,0,1,1,COVID-19
+1,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,1,1,1,1,1,0,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,1,1,0,1,0,1,0,0,Migraine
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,0,0,0,0,1,0,0,1,1,Allergic Reaction
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,0,0,0,1,0,1,1,0,Allergic Reaction
+0,0,1,1,0,0,0,1,0,1,Migraine
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,0,1,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,1,0,1,1,0,0,1,COVID-19
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,1,1,0,0,0,1,0,0,Migraine
+0,1,1,1,1,0,0,1,0,1,Common Cold
+1,1,1,1,1,0,1,0,0,1,Flu
+1,1,1,0,0,1,1,0,0,1,COVID-19
+0,1,1,1,1,1,0,0,0,0,Common Cold
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,1,1,0,0,0,1,0,0,Migraine
+1,1,1,1,1,0,1,0,0,1,Flu
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+1,1,1,1,1,0,1,0,0,1,Flu
+0,1,1,1,1,0,0,0,0,0,Common Cold
+1,1,1,0,0,1,1,0,0,1,COVID-19
+1,1,1,1,1,0,1,0,0,1,Flu
+0,0,0,1,0,1,0,0,1,1,Allergic Reaction
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
+0,0,0,0,0,1,1,0,1,0,Allergic Reaction
+1,0,1,0,0,0,1,1,0,0,Food Poisoning
+0,0,0,0,0,1,0,0,1,0,Allergic Reaction
