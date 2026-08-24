@@ -1,6 +1,13 @@
 import streamlit as st
 from core import config
 from core.theme import inject_theme, render_header, render_footer
+import streamlit as st
+from core import config
+from core.theme import inject_theme, render_header, render_footer
+
+st.set_page_config(page_title="CareNext | AI Health Screening", page_icon="🩺", layout="centered")
+inject_theme()
+render_header("Your Health. Our Priority.")
 
 st.set_page_config(page_title="CareNext | AI Health Screening", page_icon="🩺", layout="centered")
 inject_theme()

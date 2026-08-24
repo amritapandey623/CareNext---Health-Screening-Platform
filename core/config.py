@@ -3,6 +3,34 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
+# On Hugging Face Spaces / Streamlit Cloud, secrets come from st.secrets
+# instead of a local .env file. This MUST run here (inside config.py,
+# before the constants below are computed) rather than only at the top
+# of Home.py — Streamlit executes each page as its own independent
+# script, so if any page other than Home.py happens to be the first one
+# loaded in a fresh server process, config.py would get imported (and
+# its constants permanently cached) before Home.py's secrets-loading
+# code ever ran, leaving Firebase/Groq stuck "not configured" for the
+# rest of that process's lifetime.
+try:
+    import streamlit as st
+
+    if "FIREBASE_CREDENTIALS_JSON" in st.secrets:
+        cred_path = "firebase_credentials.json"
+        if not os.path.exists(cred_path):
+            with open(cred_path, "w") as f:
+                f.write(st.secrets["FIREBASE_CREDENTIALS_JSON"])
+        os.environ["FIREBASE_CREDENTIALS_PATH"] = cred_path
+
+    if "GROQ_API_KEY" in st.secrets:
+        os.environ["GROQ_API_KEY"] = st.secrets["GROQ_API_KEY"]
+    if "FIREBASE_WEB_API_KEY" in st.secrets:
+        os.environ["FIREBASE_WEB_API_KEY"] = st.secrets["FIREBASE_WEB_API_KEY"]
+except Exception:
+    # No secrets.toml / st.secrets available — normal for local runs,
+    # which use .env instead.
+    pass
+
 # --- Firebase ---
 FIREBASE_WEB_API_KEY = os.getenv("FIREBASE_WEB_API_KEY", "")
 FIREBASE_CREDENTIALS_PATH = os.getenv("FIREBASE_CREDENTIALS_PATH", "firebase_credentials.json")
@@ -10,6 +38,9 @@ FIREBASE_ENABLED = bool(FIREBASE_WEB_API_KEY) and os.path.exists(FIREBASE_CREDEN
 
 # --- Groq ---
 GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
+# llama-3.3-70b-versatile was deprecated by Groq and shut down Aug 16, 2026.
+# openai/gpt-oss-120b is Groq's recommended replacement (comparable quality,
+# faster inference). Override via GROQ_MODEL in .env if needed.
 GROQ_MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
 RAG_ENABLED = bool(GROQ_API_KEY)
 
