@@ -1,82 +1,90 @@
-import streamlit as st
-from core import config
-from core.theme import inject_theme, render_header, render_footer
-import streamlit as st
-from core import config
-from core.theme import inject_theme, render_header, render_footer
+import os
+from dotenv import load_dotenv
 
-st.set_page_config(page_title="CareNext | AI Health Screening", page_icon="🩺", layout="centered")
-inject_theme()
-render_header("Your Health. Our Priority.")
+load_dotenv()
 
-st.set_page_config(page_title="CareNext | AI Health Screening", page_icon="🩺", layout="centered")
-inject_theme()
-render_header("Your Health. Our Priority.")
+# --- Paths (static, safe to compute at import time) ---
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+MODELS_DIR = os.path.join(BASE_DIR, "models")
+DATA_DIR = os.path.join(BASE_DIR, "data")
+KNOWLEDGE_DIR = os.path.join(DATA_DIR, "medical_knowledge")
+VECTORSTORE_DIR = os.path.join(BASE_DIR, "vectorstore")
 
-st.markdown("""
-<div class="cn-hero-title">AI-Powered Health Screening,<br>
-<span class="cn-typewriter">All In One Place.</span></div>
-<div class="cn-hero-sub">
-    Upload a photo, answer a few questions, or log your lifestyle habits —
-    CareNext routes it to the right AI model and explains the result in
-    plain language.
-</div>
-""", unsafe_allow_html=True)
+SKIN_MODEL_PATH = os.path.join(MODELS_DIR, "skin_model.pth")
+SKIN_CLASSES_PATH = os.path.join(MODELS_DIR, "skin_classes.json")
+SYMPTOM_MODEL_PATH = os.path.join(MODELS_DIR, "symptom_model.pkl")
+SYMPTOM_COLUMNS_PATH = os.path.join(MODELS_DIR, "symptom_columns.pkl")
 
-# ---------------- System design ----------------
-st.markdown('<div class="cn-badge">HOW IT WORKS</div>', unsafe_allow_html=True)
-st.markdown("""
-<div class="cn-flow">
-    <div class="cn-flow-step">📤 Upload / Enter Data</div>
-    <div class="cn-flow-arrow">→</div>
-    <div class="cn-flow-step">🧪 Quality Check</div>
-    <div class="cn-flow-arrow">→</div>
-    <div class="cn-flow-step">🤖 ML / CV Model</div>
-    <div class="cn-flow-arrow">→</div>
-    <div class="cn-flow-step">📚 RAG Explanation</div>
-    <div class="cn-flow-arrow">→</div>
-    <div class="cn-flow-step">🚦 Urgency &amp; Save</div>
-</div>
-""", unsafe_allow_html=True)
+# Demo/fallback mode flags — the app degrades gracefully if trained
+# model weights or API keys are not yet present, so it is always runnable.
+SKIN_MODEL_TRAINED = os.path.exists(SKIN_MODEL_PATH) and os.path.exists(SKIN_CLASSES_PATH)
+SYMPTOM_MODEL_TRAINED = os.path.exists(SYMPTOM_MODEL_PATH) and os.path.exists(SYMPTOM_COLUMNS_PATH)
 
-st.markdown("<br>", unsafe_allow_html=True)
+# --- Secrets (Firebase / Groq) are handled LAZILY below, via __getattr__ ---
+# On Hugging Face Spaces / Streamlit Cloud, secrets come from st.secrets
+# instead of a local .env file. Accessing st.secrets counts as a Streamlit
+# "command" — if it happened here at plain import time, it could run
+# BEFORE a page's st.set_page_config() call (since imports always run
+# first), which breaks Streamlit's "set_page_config must be the very
+# first command" rule and crashes the page. Deferring this to first
+# ATTRIBUTE ACCESS (via module __getattr__, PEP 562) means it only runs
+# when a page actually reads e.g. config.FIREBASE_ENABLED, which always
+# happens later in a page's body — safely after set_page_config().
+_secrets_bootstrapped = False
 
-# ---------------- Feature dashboards ----------------
-st.markdown('<div class="cn-badge">DASHBOARDS</div>', unsafe_allow_html=True)
 
-FEATURES = [
-    ("🖼️", "Skin Analysis", "Upload a photo of a skin concern for CV-based condition screening.",
-     "1_Skin_Analysis", ["Image quality auto-check", "7-condition classifier", "Grounded explanation"]),
-    ("🤒", "Symptom Checker", "Select your symptoms for an ML-based likely-condition prediction.",
-     "2_Symptom_Checker", ["RandomForest model", "Ranked probability list", "Care guidance"]),
-    ("🎥", "Posture Video", "Upload a short video for pose-based posture analysis.",
-     "3_Posture_Video", ["MediaPipe pose tracking", "Shoulder & hip tilt metrics", "Asymmetry flags"]),
-    ("🧠", "Mental Health Score", "A lifestyle-based wellness score from sleep, stress, and habits.",
-     "5_Mental_Health", ["Regression model", "Sleep & stress factors", "Wellness band + tips"]),
-    ("⚖️", "Obesity Check", "Quick BMI-based screening with personalized guidance.",
-     "6_Obesity_Check", ["Instant BMI calculation", "Category classification", "Health guidance"]),
-    ("📊", "History", "Track all your past screenings over time in one place.",
-     "4_History", ["Per-user Firestore log", "Trend charts", "Full screening record"]),
-]
+def _bootstrap_secrets_once():
+    global _secrets_bootstrapped
+    if _secrets_bootstrapped:
+        return
+    _secrets_bootstrapped = True
+    try:
+        import streamlit as st
 
-for icon, title, desc, page, points in FEATURES:
-    bullets = "".join(f'<li><span class="cn-dot"></span>{p}</li>' for p in points)
-    st.markdown(f"""
-    <div class="cn-card">
-        <h4>{icon} {title}</h4>
-        <p>{desc}</p>
-        <ul class="cn-feature-list">{bullets}</ul>
-    </div>
-    """, unsafe_allow_html=True)
-    if st.button(f"Open {title} →", key=f"open_{page}"):
-        st.switch_page(f"pages/{page}.py")
+        if "FIREBASE_CREDENTIALS_JSON" in st.secrets:
+            cred_path = "firebase_credentials.json"
+            if not os.path.exists(cred_path):
+                with open(cred_path, "w") as f:
+                    f.write(st.secrets["FIREBASE_CREDENTIALS_JSON"])
+            os.environ["FIREBASE_CREDENTIALS_PATH"] = cred_path
 
-# ---------------- System status ----------------
-st.markdown('<div class="cn-badge">SYSTEM STATUS</div>', unsafe_allow_html=True)
-c1, c2, c3, c4 = st.columns(4)
-c1.metric("Skin Model", "Live" if config.SKIN_MODEL_TRAINED else "Demo")
-c2.metric("Symptom Model", "Live" if config.SYMPTOM_MODEL_TRAINED else "Demo")
-c3.metric("Mental Health Score ", "Live" if config.FIREBASE_ENABLED else "Not set")
-c4.metric("Posture Analysis", "Live" if config.RAG_ENABLED else "Demo")
+        if "GROQ_API_KEY" in st.secrets:
+            os.environ["GROQ_API_KEY"] = st.secrets["GROQ_API_KEY"]
+        if "FIREBASE_WEB_API_KEY" in st.secrets:
+            os.environ["FIREBASE_WEB_API_KEY"] = st.secrets["FIREBASE_WEB_API_KEY"]
+    except Exception:
+        # No secrets.toml / st.secrets available — normal for local runs,
+        # which use .env instead.
+        pass
 
-render_footer()
+
+def __getattr__(name):
+    """PEP 562 module-level lazy attribute resolution. Lets every
+    existing call site (config.FIREBASE_ENABLED, config.GROQ_API_KEY,
+    etc.) keep working unchanged, while deferring the actual secrets
+    read until the attribute is first genuinely accessed."""
+    if name in (
+        "FIREBASE_WEB_API_KEY", "FIREBASE_CREDENTIALS_PATH", "FIREBASE_ENABLED",
+        "GROQ_API_KEY", "GROQ_MODEL", "RAG_ENABLED",
+    ):
+        _bootstrap_secrets_once()
+
+        if name == "FIREBASE_WEB_API_KEY":
+            return os.getenv("FIREBASE_WEB_API_KEY", "")
+        if name == "FIREBASE_CREDENTIALS_PATH":
+            return os.getenv("FIREBASE_CREDENTIALS_PATH", "firebase_credentials.json")
+        if name == "FIREBASE_ENABLED":
+            web_key = os.getenv("FIREBASE_WEB_API_KEY", "")
+            cred_path = os.getenv("FIREBASE_CREDENTIALS_PATH", "firebase_credentials.json")
+            return bool(web_key) and os.path.exists(cred_path)
+        if name == "GROQ_API_KEY":
+            return os.getenv("GROQ_API_KEY", "")
+        if name == "GROQ_MODEL":
+            # llama-3.3-70b-versatile was deprecated by Groq and shut down
+            # Aug 16, 2026. openai/gpt-oss-120b is Groq's recommended
+            # replacement. Override via GROQ_MODEL in .env/secrets if needed.
+            return os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
+        if name == "RAG_ENABLED":
+            return bool(os.getenv("GROQ_API_KEY", ""))
+
+    raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
