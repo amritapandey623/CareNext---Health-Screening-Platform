@@ -9,6 +9,7 @@ st.set_page_config(page_title="CareNext | AI Health Screening", page_icon="🩺"
 inject_theme()
 render_header("Your Health. Our Priority.")
 
+
 st.markdown("""
 <div class="cn-hero-title">AI-Powered Health Screening,<br>
 <span class="cn-typewriter">All In One Place.</span></div>

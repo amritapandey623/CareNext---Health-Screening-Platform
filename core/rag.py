@@ -45,16 +45,61 @@ def _vectorstore_ready() -> bool:
     return os.path.exists(config.VECTORSTORE_DIR) and len(os.listdir(config.VECTORSTORE_DIR)) > 0
 
 
-def retrieve_context(query: str, k: int = 3) -> str:
-    if not _vectorstore_ready():
-        return ""
+def _load_db():
+    """Open the persisted Chroma DB. Cached per-process (via
+    st.cache_resource when available) so this only actually runs once,
+    not on every single retrieve_context() call."""
     from langchain_community.vectorstores import Chroma
     from langchain_community.embeddings import HuggingFaceEmbeddings
 
     embeddings = HuggingFaceEmbeddings(model_name=EMBED_MODEL)
-    db = Chroma(persist_directory=config.VECTORSTORE_DIR, embedding_function=embeddings)
-    results = db.similarity_search(query, k=k)
-    return "\n\n".join(r.page_content for r in results)
+    return Chroma(persist_directory=config.VECTORSTORE_DIR, embedding_function=embeddings)
+
+
+def _get_db_self_healing():
+    """Returns a working Chroma DB, auto-building it if missing and
+    auto-REBUILDING it from scratch if the persisted files are corrupt
+    or were created by an incompatible ChromaDB version (a real risk
+    when a vectorstore/ built locally gets committed to git and then
+    deployed onto a server with a different resolved chromadb version —
+    ChromaDB's on-disk schema is not always cross-version compatible)."""
+    import shutil
+
+    if not _vectorstore_ready():
+        build_vectorstore()
+        return _load_db()
+
+    try:
+        db = _load_db()
+        # Touch it immediately so a version-mismatch error surfaces here,
+        # not later inside similarity_search().
+        db.get()
+        return db
+    except Exception as e:
+        print(f"Vectorstore appears corrupt/incompatible ({e}); rebuilding from scratch...")
+        if os.path.exists(config.VECTORSTORE_DIR):
+            shutil.rmtree(config.VECTORSTORE_DIR)
+        build_vectorstore()
+        return _load_db()
+
+
+try:
+    import streamlit as st
+    _get_db_cached = st.cache_resource(show_spinner=False)(_get_db_self_healing)
+except Exception:
+    # Not running inside Streamlit (e.g. a plain CLI script) — fall back
+    # to an uncached call.
+    _get_db_cached = _get_db_self_healing
+
+
+def retrieve_context(query: str, k: int = 3) -> str:
+    try:
+        db = _get_db_cached()
+        results = db.similarity_search(query, k=k)
+        return "\n\n".join(r.page_content for r in results)
+    except Exception as e:
+        print(f"RAG retrieval failed: {e}")
+        return ""
 
 
 def generate_explanation(condition: str, confidence: float, context: str) -> str:
