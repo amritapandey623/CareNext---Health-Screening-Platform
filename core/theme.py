@@ -256,35 +256,3 @@ def render_footer():
     </div>
     """, unsafe_allow_html=True)
 
-def render_chat_widget():
-    """Floating 'Ask CareNext' assistant, pinned to the bottom-right via
-    CSS in inject_theme(). Uses a plain form (not st.chat_input) since
-    st.chat_input has known bugs escaping its parent container and
-    pinning to the whole page instead of staying inside the popover."""
-    from core.chatbot import get_chatbot_reply
-
-    if "cn_chat_messages" not in st.session_state:
-        st.session_state.cn_chat_messages = [
-            {"role": "assistant", "content": "Hi! Tell me what's bothering you and I'll point you to the right CareNext tool."}
-        ]
-
-    with st.popover("💬 Ask CareNext"):
-        st.markdown('<div class="cn-chat-title">CareNext Assistant</div>', unsafe_allow_html=True)
-
-        for msg in st.session_state.cn_chat_messages:
-            with st.chat_message(msg["role"]):
-                st.write(msg["content"])
-
-        with st.form("cn_chat_form", clear_on_submit=True):
-            user_input = st.text_input(
-                "Your question", label_visibility="collapsed",
-                placeholder="Describe your concern...",
-            )
-            submitted = st.form_submit_button("Send")
-
-        if submitted and user_input.strip():
-            st.session_state.cn_chat_messages.append({"role": "user", "content": user_input.strip()})
-            with st.spinner("Thinking..."):
-                reply = get_chatbot_reply(st.session_state.cn_chat_messages)
-            st.session_state.cn_chat_messages.append({"role": "assistant", "content": reply})
-            st.rerun()
