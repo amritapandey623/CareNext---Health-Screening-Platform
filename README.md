@@ -1,5 +1,59 @@
 # 🩺 CareNext — AI Health Screening Platform
 
+<div align="center">
+
+# ✨ CareNext
+
+### **AI-powered multimodal health screening — built for smarter, more explainable first-level screening.**
+
+[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-CareNext-00C853?style=for-the-badge)](https://care-next-health-screening-platform.streamlit.app/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-2026-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-Computer_Vision-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![Firebase](https://img.shields.io/badge/Firebase-Auth_&_History-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://firebase.google.com/)
+
+<br>
+
+### 🚀 **[Try CareNext Live →](https://care-next-health-screening-platform.streamlit.app/)**
+
+</div>
+
+---
+
+```mermaid
+flowchart TD
+    A["🧑‍⚕️ User"] --> B["🌐 CareNext Platform"]
+
+    B --> C["🔐 Firebase Authentication"]
+    B --> D["🧴 Skin Analysis"]
+    B --> E["🩺 Symptom Checker"]
+    B --> F["🧍 Posture Analysis"]
+    B --> G["📜 Screening History"]
+
+    D --> H["OpenCV Preprocessing"]
+    H --> I["PyTorch / EfficientNet-B0"]
+    I --> J["Skin Classification"]
+
+    E --> K["Symptom Features"]
+    K --> L["Scikit-learn Random Forest"]
+    L --> M["ML Prediction"]
+
+    F --> N["OpenCV + MediaPipe"]
+    N --> O["Pose / Posture Analysis"]
+
+    J --> P["🤖 AI Agent Orchestration"]
+    M --> P
+    O --> P
+
+    P --> Q["📚 Chroma Vector Store"]
+    Q --> R["🧠 Claude + RAG"]
+    R --> S["💡 Grounded Explanation"]
+
+    S --> T["⚡ Urgency & Result Layer"]
+    T --> U["🔥 Firestore History"]
+
+    C --> U
+    U --> G
 ```mermaid
 flowchart TD
     A["🧑‍⚕️ User"] --> B["🌐 CareNext Streamlit App"]
