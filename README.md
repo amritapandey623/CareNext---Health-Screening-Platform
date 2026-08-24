@@ -1,5 +1,3 @@
-# 🩺 CareNext — AI Health Screening Platform
-
 <div align="center">
 
 # ✨ CareNext
@@ -54,6 +52,11 @@ flowchart TD
 
     C --> U
     U --> G
+
+
+# 🩺 CareNext — AI Health Screening Platform
+
+
 ```mermaid
 flowchart TD
     A["🧑‍⚕️ User"] --> B["🌐 CareNext Streamlit App"]
