@@ -1,229 +1,1017 @@
-# AI Health Multimodal Screening Platform
+# 🩺 CareNext — AI Health Screening Platform
 
-A Streamlit hub that combines computer vision (OpenCV + PyTorch), machine
-learning (scikit-learn), agent-style orchestration, RAG-grounded explanations
-(Claude + Chroma), and Firebase auth/storage.
+```mermaid
+flowchart TD
+    A["🧑‍⚕️ User"] --> B["🌐 CareNext Streamlit App"]
 
-**⚠️ This is a screening/demo tool, not a medical device. It is not a
-diagnosis. Always consult a licensed healthcare provider.**
+    B --> C["🔐 Firebase Authentication"]
+    B --> D["🧴 Skin Analysis"]
+    B --> E["🩺 Symptom Checker"]
+    B --> F["🧍 Posture Analysis"]
+    B --> G["📜 Screening History"]
 
-## What's included
+    D --> H["OpenCV Preprocessing"]
+    H --> I["PyTorch / EfficientNet-B0"]
+    I --> J["Skin Classification"]
 
-| Module | What it does |
-|---|---|
-| `app.py` | Home page + system status dashboard |
-| `pages/0_Login.py` | Firebase email/password login & register |
-| `pages/1_Skin_Analysis.py` | Upload a skin photo → CV/ML classification |
-| `pages/2_Symptom_Checker.py` | Checkbox symptoms → ML disease prediction |
-| `pages/3_Posture_Video.py` | Upload video → MediaPipe pose analysis |
-| `pages/4_History.py` | Per-user history from Firestore |
-| `core/preprocessing.py` | OpenCV: quality checks, resizing, video frame extraction |
-| `core/inference.py` | Loads and runs the trained ML/CV models |
-| `core/agent.py` | Orchestration: quality gate → model → RAG → urgency decision |
-| `core/rag.py` | Chroma vectorstore + Claude for grounded explanations |
-| `core/firebase_auth.py` | Firebase Auth (REST) + Firestore history |
-| `train_symptom_model.py` | Trains the RandomForest symptom checker |
-| `train_skin_model.py` | Trains the EfficientNet skin classifier (transfer learning) |
+    E --> K["Symptom Features"]
+    K --> L["Scikit-learn Random Forest"]
+    L --> M["Disease Prediction"]
 
-**The app runs immediately without any setup** — models and Firebase both
-have a clearly-labeled "demo mode" fallback so you can see the full UI and
-flow before training real models or wiring up Firebase.
+    F --> N["OpenCV + MediaPipe"]
+    N --> O["Pose / Posture Analysis"]
+
+    J --> P["🤖 AI Agent Orchestration"]
+    M --> P
+    O --> P
+
+    P --> Q["📚 Chroma Vector Store"]
+    Q --> R["🧠 Claude / RAG Explanation"]
+    R --> S["⚡ Urgency & Result Layer"]
+
+    C --> T["🔥 Firestore"]
+    S --> T
+    T --> G
+
+    style A stroke-width:2px
+    style B stroke-width:3px
+    style P stroke-width:3px
+    style S stroke-width:2px
+```
+
+<div align="center">
+
+# ✨ CareNext
+
+### **AI-powered multimodal health screening — built for smarter, more explainable first-level screening.**
+
+[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-CareNext-00C853?style=for-the-badge)](https://care-next-health-screening-platform.streamlit.app/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-2026-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)](https://streamlit.io/)
+[![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge\&logo=python\&logoColor=white)](https://www.python.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-Computer_Vision-EE4C2C?style=for-the-badge\&logo=pytorch\&logoColor=white)](https://pytorch.org/)
+[![Firebase](https://img.shields.io/badge/Firebase-Auth_&_History-FFCA28?style=for-the-badge\&logo=firebase\&logoColor=black)](https://firebase.google.com/)
+
+**[🌐 Try CareNext Live →](https://care-next-health-screening-platform.streamlit.app/)**
+
+</div>
 
 ---
 
-## Step 0 — Run it right now (demo mode)
+## 🧠 What is CareNext?
+
+**CareNext** is a multimodal AI health-screening platform that brings multiple screening workflows into one Streamlit application.
+
+Instead of building isolated ML demos, CareNext combines:
+
+* 🧴 **Computer Vision** for skin-image screening
+* 🩺 **Machine Learning** for symptom-based screening
+* 🧍 **Pose Estimation** for posture analysis
+* 🤖 **Agent-style orchestration** for coordinating the screening pipeline
+* 📚 **RAG** for grounded medical explanations
+* 🧠 **Claude** for natural-language explanations
+* 🔎 **Chroma** for semantic medical-knowledge retrieval
+* 🔐 **Firebase Authentication** for user accounts
+* ☁️ **Firestore** for screening history
+* 🛡️ **Quality gates and urgency logic** before presenting results
+
+> ⚠️ **Important:** CareNext is a **screening/demo and educational project, not a medical device and not a diagnostic system.** Predictions can be incorrect. Results must not be used for self-diagnosis, treatment decisions, or emergencies. Always consult a qualified healthcare professional.
+
+---
+
+# 🚀 Live Demo
+
+### 👉 [Open CareNext — AI Health Screening](https://care-next-health-screening-platform.streamlit.app/)
+
+The deployed application demonstrates the complete CareNext experience through a browser-based Streamlit interface.
+
+### Core experience
+
+```text
+Upload / Enter Information
+          ↓
+     Quality Gate
+          ↓
+    ML / CV Analysis
+          ↓
+  Agent Orchestration
+          ↓
+ RAG Knowledge Retrieval
+          ↓
+   AI Explanation
+          ↓
+ Urgency / Screening Result
+          ↓
+    Save Screening
+          ↓
+      History
+```
+
+---
+
+# 🌟 Why CareNext?
+
+Most beginner healthcare ML projects stop at:
+
+> **Input → Model → Prediction**
+
+CareNext goes further:
+
+> **Input → Validation → Model → Orchestration → Knowledge Retrieval → Explanation → Urgency → History**
+
+This makes the project a demonstration of how **AI, machine learning, computer vision, retrieval systems, authentication, and cloud persistence** can work together inside one application.
+
+---
+
+# 🧩 Key Features
+
+| Feature                   | Description                                                              |
+| ------------------------- | ------------------------------------------------------------------------ |
+| 🧴 **Skin Analysis**      | Upload a skin image and run computer-vision based classification         |
+| 🩺 **Symptom Checker**    | Select symptoms and receive an ML-based screening prediction             |
+| 🧍 **Posture Analysis**   | Upload a posture video for pose-based analysis                           |
+| 🤖 **AI Agent Layer**     | Coordinates quality checks, inference, retrieval and urgency decisions   |
+| 📚 **RAG**                | Retrieves relevant medical knowledge before generating explanations      |
+| 🧠 **Claude Integration** | Converts retrieved medical information into understandable explanations  |
+| 🔎 **Chroma Vector DB**   | Stores and retrieves medical knowledge semantically                      |
+| 🔐 **Firebase Auth**      | Email/password authentication and registration                           |
+| 📜 **Screening History**  | Stores per-user screening summaries in Firestore                         |
+| 🛡️ **Demo Mode**         | Allows the application to run even without production ML models/services |
+| 📊 **System Dashboard**   | Central landing page showing application status and available modules    |
+
+---
+
+# 🏗️ System Architecture
+
+```mermaid
+flowchart LR
+    U["👤 User"] --> UI["Streamlit UI"]
+
+    UI --> AUTH["Firebase Auth"]
+    UI --> PRE["Preprocessing"]
+
+    PRE --> IMG["🖼️ Image"]
+    PRE --> VID["🎥 Video"]
+    PRE --> SYM["🩺 Symptoms"]
+
+    IMG --> CV["OpenCV"]
+    CV --> CNN["EfficientNet-B0"]
+
+    VID --> MP["MediaPipe"]
+    MP --> POSE["Posture Analysis"]
+
+    SYM --> RF["Random Forest"]
+
+    CNN --> AG["🤖 Agent"]
+    POSE --> AG
+    RF --> AG
+
+    AG --> RAG["📚 RAG Pipeline"]
+    RAG --> CH["Chroma"]
+    CH --> KNOW["Medical Knowledge"]
+
+    KNOW --> CLAUDE["Claude"]
+    CLAUDE --> EX["💡 Explanation"]
+
+    AG --> URG["⚡ Urgency Decision"]
+    EX --> RESULT["📋 Screening Result"]
+    URG --> RESULT
+
+    AUTH --> FS["🔥 Firestore"]
+    RESULT --> FS
+    FS --> HISTORY["📜 User History"]
+```
+
+---
+
+# 🧠 The Three Screening Modules
+
+## 1. 🧴 Skin Analysis
+
+The skin-analysis module combines **computer vision + deep learning**.
+
+### Pipeline
+
+```mermaid
+flowchart TD
+    A["📷 Upload Skin Image"] --> B["Image Quality Check"]
+    B --> C["OpenCV Preprocessing"]
+    C --> D["Resize / Normalize"]
+    D --> E["EfficientNet-B0"]
+    E --> F["Classification"]
+    F --> G["Agent Layer"]
+    G --> H["RAG Retrieval"]
+    H --> I["Claude Explanation"]
+    I --> J["⚡ Screening Result"]
+```
+
+### Technology
+
+* OpenCV
+* PyTorch
+* EfficientNet-B0
+* Transfer learning
+* Image preprocessing
+* Classification pipeline
+* Optional Grad-CAM explainability
+
+The training workflow is designed around an ImageNet-pretrained **EfficientNet-B0**, which can be fine-tuned on an appropriate skin-image dataset.
+
+Example dataset structure:
+
+```text
+data/
+└── skin_dataset/
+    ├── train/
+    │   ├── melanoma/
+    │   ├── eczema/
+    │   └── normal/
+    │
+    └── val/
+        ├── melanoma/
+        ├── eczema/
+        └── normal/
+```
+
+Possible datasets include:
+
+* HAM10000
+* ISIC Archive
+* Other appropriately licensed medical-image datasets
+
+> The datasets are intentionally not bundled with the repository because of size, licensing, and privacy considerations.
+
+---
+
+# 🩺 2. Symptom Checker
+
+The symptom checker converts selected symptoms into a structured feature vector and feeds them into a machine-learning classifier.
+
+### Pipeline
+
+```mermaid
+flowchart LR
+    A["☑️ Selected Symptoms"] --> B["Feature Vector"]
+    B --> C["Random Forest"]
+    C --> D["Predicted Condition"]
+    D --> E["Agent"]
+    E --> F["RAG"]
+    F --> G["AI Explanation"]
+    G --> H["Screening Result"]
+```
+
+### Model
+
+The current training workflow uses:
+
+**Scikit-learn Random Forest**
+
+The project includes a synthetic-data generation workflow so the application can be demonstrated without requiring a large external medical dataset.
+
+### Train the model
+
+```bash
+python data/generate_symptom_data.py
+python train_symptom_model.py
+```
+
+The resulting model is saved as:
+
+```text
+models/
+└── symptom_model.pkl
+```
+
+For a serious research/production-oriented implementation, the synthetic dataset should be replaced with a properly sourced, validated, and appropriately licensed dataset.
+
+---
+
+# 🧍 3. Posture Video Analysis
+
+CareNext also explores **video-based posture analysis**.
+
+### Pipeline
+
+```mermaid
+flowchart TD
+    A["🎥 Upload Video"] --> B["OpenCV"]
+    B --> C["Frame Extraction"]
+    C --> D["MediaPipe Pose"]
+    D --> E["Landmark Detection"]
+    E --> F["Posture Analysis"]
+    F --> G["Screening Summary"]
+```
+
+### Technology
+
+* OpenCV
+* MediaPipe
+* Video frame extraction
+* Pose landmarks
+* Posture-oriented analysis
+
+This module demonstrates how CareNext can move beyond static images and tabular symptoms into **temporal visual data**.
+
+---
+
+# 🤖 AI Agent Orchestration
+
+One of the most important parts of CareNext is the orchestration layer.
+
+Instead of independently calling every model, the application uses an agent-style pipeline:
+
+```mermaid
+flowchart TD
+    A["User Input"] --> B{"Quality Gate"}
+
+    B -->|"❌ Poor Input"| C["Request Better Input"]
+    B -->|"✅ Valid"| D["Run Model"]
+
+    D --> E["Prediction"]
+    E --> F["Retrieve Relevant Knowledge"]
+
+    F --> G["Chroma Vector Store"]
+    G --> H["Claude"]
+
+    H --> I["Grounded Explanation"]
+    I --> J["Urgency Decision"]
+
+    J --> K["Final Screening Summary"]
+```
+
+The orchestration layer is responsible for coordinating:
+
+1. Input quality
+2. Model inference
+3. Knowledge retrieval
+4. Explanation generation
+5. Urgency assessment
+6. Final screening output
+
+This creates a cleaner separation between:
+
+**preprocessing → inference → reasoning → explanation → result**
+
+---
+
+# 📚 RAG — Retrieval-Augmented Medical Explanations
+
+CareNext doesn't rely exclusively on an LLM's internal knowledge.
+
+Instead, it uses a **Retrieval-Augmented Generation (RAG)** pipeline.
+
+```mermaid
+flowchart LR
+    A["Prediction"] --> B["Search Medical Knowledge"]
+    B --> C["Chroma Vector Store"]
+    C --> D["Relevant References"]
+    D --> E["Claude"]
+    E --> F["Grounded Explanation"]
+```
+
+### Knowledge base
+
+The repository includes medical-knowledge text covering example topics such as:
+
+```text
+data/medical_knowledge/
+├── melanoma.txt
+├── eczema.txt
+├── psoriasis.txt
+├── acne.txt
+├── fungal_infection.txt
+├── flu.txt
+├── covid19.txt
+├── migraine.txt
+├── food_poisoning.txt
+└── allergic_reaction.txt
+```
+
+The knowledge base can be expanded as additional screening modules are introduced.
+
+### Build the vector store
+
+```bash
+python -c "from core.rag import build_vectorstore; build_vectorstore()"
+```
+
+Run this again whenever the medical knowledge files are modified.
+
+### Why RAG?
+
+The goal is to make explanations:
+
+* 📖 Reference-grounded
+* 🔎 More traceable
+* 🧠 Context-aware
+* ✍️ Easier for users to understand
+
+If the Claude API is unavailable, the system can fall back to displaying retrieved reference material rather than completely failing the explanation stage.
+
+---
+
+# 🔐 Firebase Authentication
+
+CareNext supports Firebase-based authentication.
+
+### Capabilities
+
+* Email/password registration
+* Login
+* User sessions
+* Guest/demo fallback
+* User-specific screening history
+
+Architecture:
+
+```mermaid
+flowchart LR
+    U["👤 User"] --> L["Login / Register"]
+    L --> A["Firebase Authentication"]
+    A --> S["Authenticated Session"]
+    S --> C["CareNext"]
+    C --> F["Firestore"]
+```
+
+---
+
+# 📜 Screening History
+
+After a screening workflow completes, CareNext can store a **screening summary** associated with the authenticated user.
+
+Example conceptual structure:
+
+```text
+users/
+└── {userId}/
+    └── screenings/
+        ├── screening_001
+        ├── screening_002
+        └── screening_003
+```
+
+The history page allows users to review previous screening results.
+
+> Uploaded images and videos are **not automatically persisted as part of this workflow**. The application primarily stores screening summaries. Any future media-storage implementation should be designed with privacy and compliance requirements in mind.
+
+---
+
+# 🛡️ Demo Mode
+
+One of the project's useful design decisions is the presence of **clearly labeled fallback/demo behavior**.
+
+The application can still demonstrate its UI and workflow when:
+
+* ML model weights are unavailable
+* Firebase is not configured
+* External AI credentials are unavailable
+
+This makes the project easier to run, test, present, and evaluate.
+
+### Demo mode ≠ real medical prediction
+
+Demo predictions are clearly intended for demonstrating application flow and **must not be interpreted as medically valid predictions**.
+
+---
+
+# 🗂️ Project Structure
+
+```text
+CareNext---Health-Screening-Platform/
+│
+├── app.py
+├── requirements.txt
+├── .env.example
+├── README.md
+│
+├── pages/
+│   ├── 0_Login.py
+│   ├── 1_Skin_Analysis.py
+│   ├── 2_Symptom_Checker.py
+│   ├── 3_Posture_Video.py
+│   └── 4_History.py
+│
+├── core/
+│   ├── preprocessing.py
+│   ├── inference.py
+│   ├── agent.py
+│   ├── rag.py
+│   ├── firebase_auth.py
+│   └── config.py
+│
+├── data/
+│   ├── generate_symptom_data.py
+│   ├── symptom_dataset/
+│   │   └── symptoms.csv
+│   │
+│   ├── medical_knowledge/
+│   │   ├── melanoma.txt
+│   │   ├── eczema.txt
+│   │   ├── psoriasis.txt
+│   │   ├── acne.txt
+│   │   └── ...
+│   │
+│   └── skin_dataset/
+│
+├── models/
+│   ├── symptom_model.pkl
+│   ├── skin_model.pth
+│   └── skin_classes.json
+│
+├── train_symptom_model.py
+└── train_skin_model.py
+```
+
+---
+
+# ⚙️ Technology Stack
+
+<div align="center">
+
+| Layer               | Technology                |
+| ------------------- | ------------------------- |
+| 🎨 UI               | Streamlit                 |
+| 🐍 Language         | Python                    |
+| 👁️ Computer Vision | OpenCV                    |
+| 🧠 Deep Learning    | PyTorch                   |
+| 🖼️ Image Model     | EfficientNet-B0           |
+| 📊 Machine Learning | Scikit-learn              |
+| 🧍 Pose Estimation  | MediaPipe                 |
+| 🤖 LLM              | Claude                    |
+| 📚 RAG              | Chroma                    |
+| 🔐 Authentication   | Firebase Authentication   |
+| 🗄️ Database        | Firestore                 |
+| 🚀 Deployment       | Streamlit Community Cloud |
+| 🧪 Demo Data        | Synthetic symptom dataset |
+
+</div>
+
+---
+
+# 🛠️ Run Locally
+
+## 1. Clone the repository
+
+```bash
+git clone https://github.com/amritapandey623/CareNext---Health-Screening-Platform.git
+cd CareNext---Health-Screening-Platform
+```
+
+## 2. Create a virtual environment
+
+### Windows
 
 ```bash
 python -m venv venv
-source venv/bin/activate        # Windows: venv\Scripts\activate
+venv\Scripts\activate
+```
+
+### macOS / Linux
+
+```bash
+python -m venv venv
+source venv/bin/activate
+```
+
+## 3. Install dependencies
+
+```bash
 pip install -r requirements.txt
+```
+
+## 4. Start CareNext
+
+```bash
 streamlit run app.py
 ```
 
-Open the local URL Streamlit prints. Skin analysis and the symptom checker
-will work with random/demo predictions (clearly labeled), Firebase pages will
-show a "not configured" notice, and Login will run as a guest.
+Then open the local Streamlit URL shown in your terminal.
 
 ---
 
-## Step 1 — Train the symptom-checker model (fast, ~1 minute)
+# 🧪 Train the Symptom Model
 
 ```bash
-python data/generate_symptom_data.py    # creates synthetic training data
-python train_symptom_model.py           # trains + saves models/symptom_model.pkl
+python data/generate_symptom_data.py
+python train_symptom_model.py
 ```
 
-This uses a synthetic dataset so it works immediately. For a real project,
-replace `data/symptom_dataset/symptoms.csv` with a public dataset such as
-Kaggle's "Disease Symptom Prediction" dataset — just keep the same column
-structure (symptom columns as 0/1, final column named `disease`) and rerun
-`train_symptom_model.py`.
+This generates synthetic training data and trains the Random Forest model.
 
 ---
 
-## Step 2 — Train the skin classifier (needs a real image dataset)
+# 🖼️ Train the Skin Model
 
-1. Download a dataset — good options:
-   - [HAM10000](https://www.kaggle.com/datasets/kmader/skin-cancer-mnist-ham10000) (Kaggle)
-   - [ISIC Archive](https://www.isic-archive.com/)
-2. Arrange it like this:
-   ```
-   data/skin_dataset/
-       train/melanoma/*.jpg
-       train/eczema/*.jpg
-       train/normal/*.jpg
-       val/melanoma/*.jpg
-       val/eczema/*.jpg
-       val/normal/*.jpg
-   ```
-3. Train:
-   ```bash
-   python train_skin_model.py
-   ```
-   This fine-tunes an ImageNet-pretrained EfficientNet-B0 and saves
-   `models/skin_model.pth` + `models/skin_classes.json`.
+Place the dataset into:
 
-The same script pattern (swap `DATA_DIR`) works for other image models —
-e.g. an eye-disease model on APTOS, or a chest X-ray model on a Kaggle
-pneumonia dataset — if you want to extend the hub with more modules.
+```text
+data/skin_dataset/
+```
+
+with the appropriate training and validation folders.
+
+Then run:
+
+```bash
+python train_skin_model.py
+```
+
+The training process generates:
+
+```text
+models/
+├── skin_model.pth
+└── skin_classes.json
+```
 
 ---
 
-## Step 3 — Set up RAG (grounded explanations)
+# 📚 Configure RAG
 
-1. Get an Anthropic API key: https://console.anthropic.com
-2. Copy `.env.example` to `.env` and fill in `ANTHROPIC_API_KEY`
-3. Add/edit files in `data/medical_knowledge/*.txt` (10 are included already
-   — melanoma, eczema, psoriasis, acne, fungal infection, flu, COVID-19,
-   migraine, food poisoning, allergic reaction). Add more as you add modules.
-4. Build the vector index:
-   ```bash
-   python -c "from core.rag import build_vectorstore; build_vectorstore()"
-   ```
-   Rerun this any time you change files in `data/medical_knowledge/`.
+Create a `.env` file from `.env.example`:
 
-Without an API key, explanations fall back to showing the raw retrieved
-reference text instead of an LLM-generated summary — still useful, just
-less polished.
+```bash
+cp .env.example .env
+```
 
----
+Add your Anthropic API key:
 
-## Step 4 — Set up Firebase (auth + history)
+```env
+ANTHROPIC_API_KEY=your-api-key
+```
 
-1. Go to the [Firebase Console](https://console.firebase.google.com) → **Create Project**
-2. **Authentication** → Sign-in method → enable **Email/Password**
-3. **Firestore Database** → Create database → start in production mode
-4. **Project Settings → Service Accounts** → Generate new private key
-   → downloads a JSON file. Save it as `firebase_credentials.json` in the
-   project root (this file is git-ignored — never commit it).
-5. **Project Settings → General** → copy the **Web API Key**
-6. In your `.env`:
-   ```
-   FIREBASE_WEB_API_KEY=paste-your-web-api-key
-   FIREBASE_CREDENTIALS_PATH=firebase_credentials.json
-   ```
-7. Set Firestore security rules (Console → Firestore → Rules) so each user
-   can only touch their own data (this matters most if you later add
-   client-side Firestore access, e.g. a companion mobile app):
-   ```
-   rules_version = '2';
-   service cloud.firestore {
-     match /databases/{database}/documents {
-       match /users/{userId} {
-         allow read, write: if request.auth != null && request.auth.uid == userId;
-         match /screenings/{screeningId} {
-           allow read, write: if request.auth != null && request.auth.uid == userId;
-         }
-       }
-     }
-   }
-   ```
-8. Restart the app: `streamlit run app.py`. The Login page should now allow
-   real registration/login, and screenings will save to Firestore, visible
-   on the History page.
+Then build the vector store:
 
-**Important:** standard Firestore is **not HIPAA-compliant** unless you're
-on a paid GCP plan with a signed BAA. Fine for a demo/portfolio project —
-flag this clearly if anyone might mistake it for production-ready.
+```bash
+python -c "from core.rag import build_vectorstore; build_vectorstore()"
+```
 
 ---
 
-## Step 5 — (Optional) Add Grad-CAM heatmaps
+# 🔥 Configure Firebase
 
-To visually show *where* the skin model is focusing (builds trust in a demo):
+Create a Firebase project and enable:
+
+* Authentication
+* Email/Password sign-in
+* Firestore Database
+
+Then configure the required credentials through environment variables/secrets.
+
+Example:
+
+```env
+FIREBASE_WEB_API_KEY=your-web-api-key
+FIREBASE_CREDENTIALS_PATH=firebase_credentials.json
+```
+
+### ⚠️ Never commit credentials
+
+Make sure sensitive files remain excluded:
+
+```text
+.env
+firebase_credentials.json
+```
+
+Do **not** upload API keys, Firebase private keys, or other secrets to GitHub.
+
+---
+
+# ☁️ Deployment
+
+CareNext is designed to work particularly well with **Streamlit Community Cloud**.
+
+### Deployment flow
+
+```mermaid
+flowchart LR
+    A["💻 Local Development"] --> B["GitHub Repository"]
+    B --> C["Streamlit Community Cloud"]
+    C --> D["🔐 Secrets"]
+    D --> E["🚀 CareNext Live"]
+```
+
+### Streamlit deployment
+
+1. Push the repository to GitHub.
+2. Open Streamlit Community Cloud.
+3. Connect the GitHub repository.
+4. Select `app.py` as the entry point.
+5. Configure required secrets.
+6. Deploy.
+
+### Current deployment
+
+**🚀 [CareNext Live Demo](https://care-next-health-screening-platform.streamlit.app/)**
+
+---
+
+# 🐳 Docker Deployment
+
+A minimal Docker setup can be used for self-hosted deployment:
+
+```dockerfile
+FROM python:3.11-slim
+
+WORKDIR /app
+
+COPY requirements.txt .
+
+RUN pip install -r requirements.txt
+
+COPY . .
+
+EXPOSE 8501
+
+CMD ["streamlit", "run", "app.py", "--server.port=8501", "--server.address=0.0.0.0"]
+```
+
+Build:
+
+```bash
+docker build -t carenext .
+```
+
+Run:
+
+```bash
+docker run -p 8501:8501 --env-file .env carenext
+```
+
+---
+
+# 🔬 Optional Explainability — Grad-CAM
+
+For the skin classifier, Grad-CAM can be added to visualize which areas of an image influenced the model.
+
+Install:
 
 ```bash
 pip install pytorch-grad-cam
 ```
+
+Conceptually:
 
 ```python
 from pytorch_grad_cam import GradCAM
 from pytorch_grad_cam.utils.image import show_cam_on_image
 
 def generate_heatmap(model, img_tensor, target_layer, original_img):
-    cam = GradCAM(model=model, target_layers=[target_layer])
-    grayscale_cam = cam(input_tensor=img_tensor)[0]
-    return show_cam_on_image(original_img / 255.0, grayscale_cam, use_rgb=True)
+    cam = GradCAM(
+        model=model,
+        target_layers=[target_layer]
+    )
+
+    grayscale_cam = cam(
+        input_tensor=img_tensor
+    )[0]
+
+    return show_cam_on_image(
+        original_img / 255.0,
+        grayscale_cam,
+        use_rgb=True
+    )
 ```
 
-Call this in `pages/1_Skin_Analysis.py` after prediction and display with
-`st.image(heatmap)` next to the original upload.
+This can make model behavior more visually understandable during demonstrations.
 
 ---
 
-## Step 6 — Deploy
+# 🔒 Security & Privacy Considerations
 
-### Option A: Streamlit Community Cloud (free, easiest)
-1. Push this project to a **public or private** GitHub repo (make sure
-   `.env` and `firebase_credentials.json` are excluded via `.gitignore` —
-   already set up for you)
-2. Go to [share.streamlit.io](https://share.streamlit.io) → New app →
-   connect your repo → set main file to `app.py`
-3. In the app's **Settings → Secrets**, paste your env variables in TOML format:
-   ```toml
-   ANTHROPIC_API_KEY = "sk-ant-..."
-   FIREBASE_WEB_API_KEY = "..."
-   ```
-4. For the Firebase service account JSON, since Streamlit Cloud secrets
-   are TOML, either:
-   - Paste the JSON contents as a single secret string and write it to a
-     temp file at app startup (`core/config.py` can be adjusted to read
-     `st.secrets["FIREBASE_CREDENTIALS_JSON"]` and dump it to disk), or
-   - Store it in a private cloud bucket and fetch it at startup.
-5. Note: large model weights (`skin_model.pth`) may exceed GitHub's 100MB
-   file limit — use [Git LFS](https://git-lfs.github.com/) or host the
-   weights externally (e.g. Hugging Face Hub) and download them on startup.
+Because CareNext deals with health-related information, security is a major consideration.
 
-### Option B: Hugging Face Spaces
-1. Create a new Space → SDK: Streamlit
-2. Push this repo to the Space's git remote
-3. Add secrets under Space Settings → Repository secrets
-4. Spaces has more generous storage for model weights than GitHub
+### Never commit
 
-### Option C: Your own server (Docker)
-```dockerfile
-FROM python:3.11-slim
-WORKDIR /app
-COPY requirements.txt .
-RUN pip install -r requirements.txt
-COPY . .
-EXPOSE 8501
-CMD ["streamlit", "run", "app.py", "--server.port=8501", "--server.address=0.0.0.0"]
+```text
+.env
+firebase_credentials.json
+API keys
+private credentials
+user health data
 ```
-```bash
-docker build -t health-screening-app .
-docker run -p 8501:8501 --env-file .env health-screening-app
-```
+
+### Important considerations
+
+* Use secrets management for API keys.
+* Apply restrictive Firestore security rules.
+* Avoid storing unnecessary health information.
+* Do not store uploaded medical images unless absolutely necessary.
+* Use anonymized data for testing.
+* Validate datasets and model performance before drawing conclusions.
+* Treat all model predictions as uncertain.
+* Do not present the application as a medical diagnostic system.
 
 ---
 
-## Things you still need to do yourself
+# ⚠️ Medical Safety Disclaimer
 
-1. **Download real datasets** for image models (HAM10000, APTOS, chest X-ray) — not included, due to size/licensing.
-2. **Run the two training scripts** and confirm accuracy is acceptable before demoing.
-3. **Get your own API keys**: Anthropic API key, Firebase project.
-4. **Expand `data/medical_knowledge/`** if you add more screening modules (eye, X-ray, dental, etc.) — RAG quality depends on this content.
-5. **Review Firestore security rules** before putting this anywhere public.
-6. **Decide on image/video storage**: this build does NOT persist uploaded images/videos anywhere — only prediction summaries go to Firestore. If you want to store the media itself, add Firebase Storage upload calls, and think carefully about privacy/compliance implications for health imagery.
-7. **Add more modules** if desired (eye screening, X-ray, dental) — reuse the same `preprocessing.py` → `inference.py` → `agent.py` → `rag.py` pattern.
-8. **Test on real (anonymized) images** before showing this to anyone as more than a portfolio piece.
+**CareNext is a portfolio/research/demo application.**
+
+It is **not**:
+
+* ❌ A medical device
+* ❌ A replacement for a doctor
+* ❌ A diagnostic service
+* ❌ A treatment recommendation system
+* ❌ An emergency medical service
+
+AI/ML predictions can produce false positives and false negatives.
+
+**Never use CareNext to make medical decisions. Consult a licensed healthcare professional for proper evaluation and treatment.**
+
+---
+
+# 📈 Future Roadmap
+
+CareNext is structured so additional screening modules can be plugged into the same architecture.
+
+### Planned / Possible Extensions
+
+* [ ] 👁️ Eye disease screening
+* [ ] 🫁 Chest X-ray screening
+* [ ] 🦷 Dental screening
+* [ ] 🧠 Additional symptom models
+* [ ] 🔬 Better medical datasets
+* [ ] 📊 Model evaluation dashboard
+* [ ] 📈 Confidence calibration
+* [ ] 🔍 Grad-CAM visualization
+* [ ] 🧠 Improved RAG evaluation
+* [ ] 📚 Source citations for retrieved medical knowledge
+* [ ] 🗃️ More robust screening history
+* [ ] 📱 Mobile-friendly interface
+* [ ] 🐳 Containerized production deployment
+* [ ] 🧪 Automated ML evaluation pipeline
+
+---
+
+# 🧱 Extending CareNext
+
+The architecture intentionally follows a reusable pattern:
+
+```text
+New Screening Module
+        ↓
+Preprocessing
+        ↓
+Inference
+        ↓
+Agent
+        ↓
+RAG
+        ↓
+Explanation
+        ↓
+Urgency
+        ↓
+History
+```
+
+For example, adding an eye-screening module could follow:
+
+```text
+Eye Image
+   ↓
+OpenCV Preprocessing
+   ↓
+Eye Disease Model
+   ↓
+Agent
+   ↓
+Eye Medical Knowledge
+   ↓
+RAG
+   ↓
+Claude
+   ↓
+Screening Summary
+```
+
+This makes CareNext more than a single ML model — it acts as a **modular AI screening hub**.
+
+---
+
+# 📊 What Makes This Project Interesting?
+
+CareNext brings together several areas of modern software and AI engineering:
+
+### 🤖 AI Engineering
+
+* LLM integration
+* Agent-style orchestration
+* RAG
+* Vector search
+* Grounded explanations
+
+### 🧠 Machine Learning
+
+* Random Forest
+* Transfer learning
+* EfficientNet
+* Model inference
+* Dataset preparation
+
+### 👁️ Computer Vision
+
+* OpenCV
+* Image preprocessing
+* Image classification
+* Video processing
+* Pose estimation
+
+### ☁️ Application Engineering
+
+* Streamlit
+* Firebase
+* Firestore
+* Authentication
+* Cloud deployment
+
+### 🛡️ Responsible AI
+
+* Demo-mode separation
+* Medical disclaimer
+* Privacy considerations
+* Grounded explanations
+* Avoiding unnecessary media persistence
+
+---
+
+# 💡 Project Philosophy
+
+> **Don't just predict. Validate → retrieve → explain → communicate responsibly.**
+
+CareNext was designed around the idea that an AI-powered health application should not simply output a label.
+
+It should also consider:
+
+**Was the input usable?**
+
+↓
+
+**What does the model predict?**
+
+↓
+
+**What supporting knowledge is relevant?**
+
+↓
+
+**Can the result be explained clearly?**
+
+↓
+
+**How urgent might the situation be?**
+
+↓
+
+**How should the result be communicated safely?**
+
+---
+
+# 👩‍💻 Author
+
+<div align="center">
+
+### **Amrita Pandey**
+
+**Computer Science & Engineering Student | AI/ML & Full-Stack Developer**
+
+Building projects at the intersection of:
+
+**AI 🤖 · Machine Learning 🧠 · Computer Vision 👁️ · Full-Stack Development 💻**
+
+<br>
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/amritapandey623)
+
+</div>
+
+---
+
+# ⭐ Support the Project
+
+If you found CareNext interesting:
+
+⭐ **Star the repository**
+🍴 **Fork it**
+🧪 **Experiment with the architecture**
+💡 **Suggest new screening modules**
+🐛 **Report issues**
+🚀 **Build on top of it**
+
+---
+
+<div align="center">
+
+## 🩺 CareNext
+
+### **Multimodal AI. Grounded explanations. Responsible screening.**
+
+**[🚀 Launch CareNext](https://care-next-health-screening-platform.streamlit.app/)**
+
+<br>
+
+*Designed as an AI/ML portfolio and educational project — not a medical diagnostic system.*
+
+</div>
