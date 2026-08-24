@@ -4,6 +4,7 @@ from core.theme import inject_theme, render_header, render_footer
 import streamlit as st
 from core import config
 from core.theme import inject_theme, render_header, render_footer
+from core.theme import inject_theme, render_header, render_footer, render_chat_widget
 
 st.set_page_config(page_title="CareNext | AI Health Screening", page_icon="🩺", layout="centered")
 inject_theme()
@@ -77,3 +78,5 @@ c3.metric("Mental Health Score ", "Live" if config.FIREBASE_ENABLED else "Not se
 c4.metric("Posture Analysis", "Live" if config.RAG_ENABLED else "Demo")
 
 render_footer()
+
+render_chat_widget()
