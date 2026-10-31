@@ -15,7 +15,7 @@ st.markdown("""
 <div class="cn-hero-title">AI-Powered Health Screening,<br>
 <span class="cn-typewriter">All In One Place.</span></div>
 <div class="cn-hero-sub">
-    Upload a photo, answer a few questions, or log your lifestyle habits —
+    Upload a photo, answer a few questions about your health issues, or log your lifestyle habits —
     CareNext routes it to the right AI model and explains the result in
     plain language.
 </div>
