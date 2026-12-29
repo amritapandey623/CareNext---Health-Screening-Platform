@@ -30,7 +30,7 @@ st.markdown("""
     <div class="cn-flow-arrow">→</div>
     <div class="cn-flow-step">🤖 ML / CV Model</div>
     <div class="cn-flow-arrow">→</div>
-    <div class="cn-flow-step">📚 RAG Explanation</div>
+    <div class="cn-flow-step">📚 RAG Explanation..</div>
     <div class="cn-flow-arrow">→</div>
     <div class="cn-flow-step">🚦 Urgency &amp; Save</div>
 </div>
